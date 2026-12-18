@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="websiteTitle websiteDesc">
+  <title id="websiteTitle">个人网站项目封面</title>
+  <desc id="websiteDesc">浅色蓝粉渐变背景上的浏览器窗口，展示着李象军个人网站的新版首页：左侧竖排导航、右侧姓名和统计卡片。</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cfe6ff"/>
+      <stop offset="0.4" stop-color="#e3e4ff"/>
+      <stop offset="0.68" stop-color="#f4e1ff"/>
+      <stop offset="1" stop-color="#ffd4e9"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2e7cf6"/>
+      <stop offset="0.5" stop-color="#7c6cf7"/>
+      <stop offset="1" stop-color="#f05a9f"/>
+    </linearGradient>
+    <linearGradient id="pageBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f5f7ff"/>
+    </linearGradient>
+    <radialGradient id="whiteGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#4050a0" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="520" fill="url(#bg)"/>
+  <circle cx="760" cy="80" r="260" fill="url(#whiteGlow)"/>
+  <circle cx="860" cy="460" r="190" fill="#f05a9f" opacity="0.07"/>
+  <circle cx="50" cy="70" r="220" fill="#2e7cf6" opacity="0.06"/>
+  <circle cx="40" cy="480" r="220" fill="#ffffff" opacity="0.3"/>
+
+  <text x="70" y="39" font-family="Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#50628c">PERSONAL SITE / 01</text>
+  <text x="830" y="39" text-anchor="end" font-family="Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#7f6aa8">HTML · CSS · JS</text>
+
+  <!-- 浏览器窗口 -->
+  <g filter="url(#shadow)">
+    <rect x="78" y="60" width="744" height="402" rx="22" fill="#ffffff" fill-opacity="0.82" stroke="#ffffff" stroke-width="1.5"/>
+    <path d="M78 84a24 24 0 0 1 24-24h696a24 24 0 0 1 24 24v30H78z" fill="#f6f8ff"/>
+    <path d="M78 114h744" stroke="#1c2b52" stroke-opacity="0.08"/>
+    <circle cx="105" cy="87" r="5" fill="#f05a9f" opacity="0.8"/>
+    <circle cx="123" cy="87" r="5" fill="#7c6cf7" opacity="0.8"/>
+    <circle cx="141" cy="87" r="5" fill="#2e7cf6" opacity="0.8"/>
+    <rect x="258" y="76" width="385" height="22" rx="11" fill="#ffffff" stroke="#1c2b52" stroke-opacity="0.08"/>
+    <circle cx="275" cy="87" r="3.5" fill="#17866f"/>
+    <text x="450" y="91" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" letter-spacing="1.6" fill="#7a86a3">lixiangjun / personal-site</text>
+  </g>
+
+  <!-- 网页内容区 -->
+  <rect x="96" y="128" width="708" height="316" rx="14" fill="url(#pageBg)"/>
+
+  <!-- 左侧导航 -->
+  <rect x="112" y="142" width="112" height="288" rx="16" fill="#ffffff" fill-opacity="0.72" stroke="#1c2b52" stroke-opacity="0.07"/>
+  <rect x="126" y="156" width="25" height="25" rx="8" fill="url(#accent)"/>
+  <text x="138.5" y="173" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#ffffff">LXJ</text>
+  <text x="160" y="172" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#16233f">李象军</text>
+  <path d="M126 192h84" stroke="#1c2b52" stroke-opacity="0.08"/>
+
+  <g font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="9">
+    <rect x="124" y="205" width="88" height="24" rx="8" fill="url(#accent)"/>
+    <text x="168" y="220" text-anchor="middle" fill="#ffffff">首页</text>
+    <text x="168" y="247" text-anchor="middle" fill="#5b6886">个人介绍</text>
+    <text x="168" y="273" text-anchor="middle" fill="#5b6886">项目作品</text>
+    <text x="168" y="299" text-anchor="middle" fill="#5b6886">联系方式</text>
+  </g>
+  <rect x="126" y="353" width="84" height="56" rx="10" fill="#ffffff" fill-opacity="0.8" stroke="#1c2b52" stroke-opacity="0.07"/>
+  <text x="138" y="369" font-family="Consolas, monospace" font-size="6.5" letter-spacing="1" fill="#2e7cf6">2026 · EIE</text>
+  <text x="138" y="384" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="9" font-weight="700" fill="#16233f">电子262班</text>
+  <text x="138" y="398" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="7.5" fill="#7f8ba7">学号 202610414213</text>
+
+  <!-- 右侧主内容 -->
+  <rect x="246" y="150" width="178" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.72" stroke="#1c2b52" stroke-opacity="0.08"/>
+  <circle cx="259" cy="160.5" r="3" fill="url(#accent)"/>
+  <text x="268" y="164" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="7.5" fill="#5b6886">2026级 · 电子信息工程 · 电子262班</text>
+
+  <text x="246" y="224" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#16233f">你好，我是</text>
+  <text x="246" y="267" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="38" font-weight="800" letter-spacing="-1.5" fill="url(#accent)">李象军</text>
+  <text x="246" y="292" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#5b6886">把复杂的东西拆开，再一点点拼回去。</text>
+
+  <rect x="246" y="310" width="83" height="26" rx="13" fill="url(#accent)"/>
+  <text x="287.5" y="327" text-anchor="middle" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">认识我一下</text>
+  <rect x="338" y="310" width="90" height="26" rx="13" fill="#ffffff" stroke="#1c2b52" stroke-opacity="0.12"/>
+  <text x="383" y="327" text-anchor="middle" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="9.5" fill="#16233f">看看项目作品</text>
+
+  <g>
+    <rect x="246" y="367" width="142" height="53" rx="11" fill="#ffffff" fill-opacity="0.74" stroke="#1c2b52" stroke-opacity="0.08"/>
+    <rect x="400" y="367" width="142" height="53" rx="11" fill="#ffffff" fill-opacity="0.74" stroke="#1c2b52" stroke-opacity="0.08"/>
+    <rect x="554" y="367" width="142" height="53" rx="11" fill="#ffffff" fill-opacity="0.74" stroke="#1c2b52" stroke-opacity="0.08"/>
+    <text x="260" y="390" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="800" fill="#2e7cf6">2026</text>
+    <text x="260" y="406" font-family="Consolas, monospace" font-size="6.5" letter-spacing="1" fill="#7f8ba7">入学年份</text>
+    <text x="414" y="390" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="800" fill="#7c6cf7">电子262</text>
+    <text x="414" y="406" font-family="Consolas, monospace" font-size="6.5" letter-spacing="1" fill="#7f8ba7">所在班级</text>
+    <text x="568" y="390" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="800" fill="#f05a9f">4 PAGES</text>
+    <text x="568" y="406" font-family="Consolas, monospace" font-size="6.5" letter-spacing="1" fill="#7f8ba7">站点页面</text>
+  </g>
+
+  <text x="70" y="493" font-family="Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#50628c">BLUE × PINK · SIDEBAR LAYOUT</text>
+  <text x="830" y="493" text-anchor="end" font-family="Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#7f6aa8">2026</text>
+</svg>

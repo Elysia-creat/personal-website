@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="pyatlasHomeTitle pyatlasHomeDesc">
+  <title id="pyatlasHomeTitle">PyAtlas 首页界面</title>
+  <desc id="pyatlasHomeDesc">深色顶部栏和首屏、黄色搜索按钮、Python 代码编辑器插画，以及下方速查条目卡片。</desc>
+
+  <defs>
+    <radialGradient id="heroGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2f6fed" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#2f6fed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heroGlow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd43b" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffd43b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M52 0H0V52" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#101827" flood-opacity="0.35"/>
+    </filter>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#101827" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- 页面底色 -->
+  <rect width="1200" height="760" fill="#f6f7f9"/>
+
+  <!-- 顶部栏 -->
+  <rect width="1200" height="56" fill="#101827"/>
+  <g transform="translate(36 14)">
+    <rect width="28" height="28" rx="7" fill="#ffd43b"/>
+    <text x="14" y="20" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="800" fill="#101827">Py</text>
+  </g>
+  <text x="74" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">PyAtlas</text>
+  <text x="138" y="33" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="10" fill="#8e9bb0">Python 基础速查</text>
+  <g font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#aeb9cb">
+    <text x="790" y="34">全部条目</text>
+    <text x="870" y="34">分类</text>
+    <text x="922" y="34">随便看看</text>
+    <text x="996" y="34" fill="#60708a">/</text>
+    <text x="1018" y="34">搜索</text>
+    <rect x="1074" y="21" width="54" height="22" rx="5" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="1101" y="36" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#aeb9cb">/</text>
+  </g>
+
+  <!-- 首屏 -->
+  <rect x="0" y="56" width="1200" height="388" fill="#101827"/>
+  <rect x="0" y="56" width="1200" height="388" fill="url(#grid)"/>
+  <circle cx="1095" cy="165" r="310" fill="url(#heroGlow)"/>
+  <circle cx="710" cy="380" r="220" fill="url(#heroGlow2)"/>
+
+  <text x="48" y="116" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#ffd43b">PYTHON FIELD GUIDE</text>
+  <text x="48" y="186" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="56" font-weight="800" letter-spacing="-2" fill="#ffffff">写 Python 时，</text>
+  <text x="48" y="248" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="56" font-weight="800" letter-spacing="-2" fill="#ffd43b">随手查一下。</text>
+
+  <text x="50" y="286" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="15" fill="#aab5c7">函数怎么用、语法怎么写、数据结构怎么选——</text>
+  <text x="50" y="309" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="15" fill="#aab5c7">搜一下，代码和解释都在这里。</text>
+
+  <!-- 搜索框 -->
+  <rect x="48" y="326" width="568" height="52" rx="13" fill="#ffffff"/>
+  <circle cx="72" cy="349" r="6" fill="none" stroke="#7c879a" stroke-width="1.8"/>
+  <path d="M76.5 353.5l5 5" fill="none" stroke="#7c879a" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="96" y="357" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="13" fill="#9aa4b5">搜索函数、语法或概念，比如 enumerate</text>
+  <rect x="517" y="333" width="88" height="38" rx="8" fill="#ffd43b"/>
+  <text x="561" y="357" text-anchor="middle" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#101827">搜索</text>
+
+  <!-- 常搜标签 -->
+  <g font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="11">
+    <text x="49" y="407" fill="#6f7d93">常搜</text>
+    <rect x="86" y="392" width="79" height="24" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="125.5" y="408" text-anchor="middle" fill="#c4cedd">列表推导式</text>
+    <rect x="173" y="392" width="61" height="24" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="203.5" y="408" text-anchor="middle" fill="#c4cedd">f-string</text>
+    <rect x="242" y="392" width="48" height="24" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="266" y="408" text-anchor="middle" fill="#c4cedd">字典</text>
+    <rect x="298" y="392" width="76" height="24" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="336" y="408" text-anchor="middle" fill="#c4cedd">try except</text>
+    <rect x="382" y="392" width="81" height="24" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="422.5" y="408" text-anchor="middle" fill="#c4cedd">enumerate</text>
+  </g>
+
+  <!-- 代码编辑器插画 -->
+  <g transform="rotate(1.2 936 252)" filter="url(#shadow)">
+    <rect x="710" y="128" width="452" height="252" rx="16" fill="#0a111e" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1.5"/>
+    <circle cx="732" cy="150" r="4.5" fill="#ff5f57"/>
+    <circle cx="748" cy="150" r="4.5" fill="#febc2e"/>
+    <circle cx="764" cy="150" r="4.5" fill="#28c840"/>
+    <text x="1136" y="154" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#65748b">lists.py</text>
+    <path d="M710 169h452" stroke="#ffffff" stroke-opacity="0.07"/>
+
+    <g font-family="Consolas, monospace" font-size="14" fill="#d6deeb">
+      <text x="734" y="202">numbers = <tspan fill="#f78c6c">[1, 2, 3, 4, 5, 6]</tspan></text>
+      <text x="734" y="226">squares = [n * n <tspan fill="#c792ea">for</tspan> n <tspan fill="#c792ea">in</tspan> numbers]</text>
+      <text x="734" y="250"><tspan fill="#82aaff">print</tspan>(squares)</text>
+      <text x="734" y="274">even = [n * n <tspan fill="#c792ea">for</tspan> n <tspan fill="#c792ea">in</tspan> numbers</text>
+      <text x="734" y="298">        <tspan fill="#c792ea">if</tspan> n % 2 == 0]</text>
+      <text x="734" y="322"><tspan fill="#82aaff">print</tspan>(even)</text>
+      <text x="734" y="354" fill="#637777"># 一行生成列表</text>
+    </g>
+  </g>
+
+  <!-- 首屏统计标签 -->
+  <g transform="rotate(-2 1090 397)" filter="url(#cardShadow)">
+    <rect x="1022" y="372" width="146" height="50" rx="11" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="1038" y="406" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#101827">63</text>
+    <text x="1080" y="403" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#5f6b7e">条速查</text>
+  </g>
+
+  <!-- 速查列表区 -->
+  <rect x="0" y="444" width="1200" height="316" fill="#f6f7f9"/>
+  <text x="48" y="480" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#2f6fed">BROWSE / ALL ENTRIES</text>
+  <text x="48" y="516" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="26" font-weight="800" letter-spacing="-0.8" fill="#172033">全部速查</text>
+  <rect x="174" y="494" width="36" height="24" rx="12" fill="#eaf0ff"/>
+  <text x="192" y="511" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#2f6fed">63</text>
+
+  <g font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="11" fill="#5f6b7e">
+    <rect x="48" y="532" width="49" height="28" rx="14" fill="#101827"/>
+    <text x="72.5" y="550" text-anchor="middle" fill="#ffffff">全部</text>
+    <rect x="105" y="532" width="66" height="28" rx="14" fill="#ffffff" stroke="#e4e8ef"/>
+    <text x="138" y="550" text-anchor="middle">语法 21</text>
+    <rect x="179" y="532" width="66" height="28" rx="14" fill="#ffffff" stroke="#e4e8ef"/>
+    <text x="212" y="550" text-anchor="middle">函数 18</text>
+    <rect x="253" y="532" width="66" height="28" rx="14" fill="#ffffff" stroke="#e4e8ef"/>
+    <text x="286" y="550" text-anchor="middle">结构 10</text>
+    <rect x="327" y="532" width="66" height="28" rx="14" fill="#ffffff" stroke="#e4e8ef"/>
+    <text x="360" y="550" text-anchor="middle">示例 14</text>
+  </g>
+
+  <!-- 条目卡片 1 -->
+  <g filter="url(#cardShadow)">
+    <rect x="48" y="576" width="542" height="164" rx="16" fill="#ffffff" stroke="#e4e8ef"/>
+    <rect x="66" y="592" width="34" height="18" rx="4" fill="#eaf0ff"/>
+    <text x="83" y="605" text-anchor="middle" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="9.5" font-weight="700" fill="#2f6fed">语法</text>
+    <text x="108" y="605" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="10" fill="#6b7688">基础语法</text>
+    <text x="66" y="636" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#172033">变量与赋值</text>
+    <text x="66" y="655" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#3f4b5f">变量只是名字到对象的引用，不需要提前声明类型。</text>
+    <rect x="66" y="666" width="506" height="56" rx="9" fill="#0d1524"/>
+    <g font-family="Consolas, monospace" font-size="11" fill="#c8d3e3">
+      <text x="82" y="688">name = <tspan fill="#c3e88d">"Ada"</tspan></text>
+      <text x="82" y="705">age = <tspan fill="#f78c6c">36</tspan></text>
+    </g>
+  </g>
+
+  <!-- 条目卡片 2 -->
+  <g filter="url(#cardShadow)">
+    <rect x="610" y="576" width="542" height="164" rx="16" fill="#ffffff" stroke="#e4e8ef"/>
+    <rect x="628" y="592" width="34" height="18" rx="4" fill="#eaf0ff"/>
+    <text x="645" y="605" text-anchor="middle" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="9.5" font-weight="700" fill="#2f6fed">语法</text>
+    <text x="670" y="605" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="10" fill="#6b7688">基础语法</text>
+    <text x="628" y="636" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#172033">f-string 格式化</text>
+    <text x="628" y="655" font-family="Segoe UI, 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#3f4b5f">在字符串前加 f，把变量和表达式直接嵌进字符串。</text>
+    <rect x="628" y="666" width="506" height="56" rx="9" fill="#0d1524"/>
+    <g font-family="Consolas, monospace" font-size="11" fill="#c8d3e3">
+      <text x="644" y="688">name = <tspan fill="#c3e88d">"Ada"</tspan></text>
+      <text x="644" y="705"><tspan fill="#82aaff">print</tspan>(<tspan fill="#c3e88d">f"{name}"</tspan>)</text>
+    </g>
+  </g>
+</svg>

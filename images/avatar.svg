@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" width="760" height="760" role="img" aria-labelledby="avatarTitle avatarDesc">
+  <title id="avatarTitle">李象军的 LXJ 字母头像</title>
+  <desc id="avatarDesc">深蓝色科技感圆形图案，中间是 LXJ 字母组合，下方写有 LI XIANGJUN 与 EST. 2026。</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060a18"/>
+      <stop offset="0.52" stop-color="#0c1230"/>
+      <stop offset="1" stop-color="#070b1a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60d8ff"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#ff78c6"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#60d8ff" stop-opacity="0.28"/>
+      <stop offset="0.5" stop-color="#a78bfa" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <rect width="760" height="760" fill="url(#bg)"/>
+  <rect width="760" height="760" fill="url(#grid)"/>
+  <circle cx="380" cy="380" r="315" fill="url(#halo)"/>
+  <circle cx="380" cy="380" r="306" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="2"/>
+  <circle cx="380" cy="380" r="268" fill="none" stroke="url(#accent)" stroke-opacity="0.42" stroke-width="2" stroke-dasharray="3 13" stroke-linecap="round"/>
+
+  <g fill="#60d8ff">
+    <circle cx="380" cy="74" r="6"/>
+    <circle cx="686" cy="380" r="6" fill="#a78bfa"/>
+    <circle cx="380" cy="686" r="6" fill="#ff78c6"/>
+    <circle cx="74" cy="380" r="6" fill="#8cf0b7"/>
+  </g>
+  <g fill="none" stroke="#60d8ff" stroke-opacity="0.28" stroke-width="1.5">
+    <path d="M380 60v34"/>
+    <path d="M700 380h-34"/>
+    <path d="M380 700v-34"/>
+    <path d="M60 380h34"/>
+  </g>
+
+  <rect x="208" y="198" width="344" height="344" rx="76" fill="#070d1e" fill-opacity="0.92" stroke="url(#frame)" stroke-width="2"/>
+  <rect x="222" y="212" width="316" height="316" rx="64" fill="none" stroke="url(#accent)" stroke-opacity="0.28" stroke-width="1.5"/>
+  <path d="M272 246h-12a14 14 0 0 0-14 14v12M488 246h12a14 14 0 0 1 14 14v12M272 494h-12a14 14 0 0 1-14-14v-12M488 494h12a14 14 0 0 0 14-14v-12" fill="none" stroke="#60d8ff" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+
+  <text x="380" y="398" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="138" font-weight="800" letter-spacing="-3" fill="url(#accent)">LXJ</text>
+  <rect x="314" y="426" width="132" height="2" fill="url(#accent)" opacity="0.7"/>
+  <text x="380" y="464" text-anchor="middle" font-family="Consolas, monospace" font-size="18" letter-spacing="4" fill="#aeb9d4">LI XIANGJUN</text>
+  <text x="380" y="492" text-anchor="middle" font-family="Consolas, monospace" font-size="13" letter-spacing="3" fill="#74809c">EST. 2026</text>
+
+  <g font-family="Consolas, monospace" font-size="13" fill="#74809c">
+    <text x="380" y="130" text-anchor="middle" letter-spacing="3">EIE / 262</text>
+    <text x="380" y="644" text-anchor="middle" letter-spacing="2">2026 · KEEP BUILDING</text>
+  </g>
+</svg>

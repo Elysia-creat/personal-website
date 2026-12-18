@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="circuitTitle circuitDesc">
+  <title id="circuitTitle">从好奇开始的电路板插画</title>
+  <desc id="circuitDesc">深蓝色背景上有一块带 LXJ 字样的芯片，彩色电路走线向四周延伸，右上角是信号波形小窗口。</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050915"/>
+      <stop offset="0.55" stop-color="#0a1128"/>
+      <stop offset="1" stop-color="#060b19"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60d8ff"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#ff78c6"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#60d8ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#60d8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff78c6" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#ff78c6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <circle cx="250" cy="140" r="300" fill="url(#glowCyan)"/>
+  <circle cx="940" cy="170" r="330" fill="url(#glowViolet)"/>
+  <circle cx="1020" cy="650" r="260" fill="url(#glowPink)"/>
+  <rect width="1200" height="760" fill="url(#grid)"/>
+
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.055">
+    <circle cx="600" cy="380" r="286" stroke-width="1.5"/>
+    <circle cx="600" cy="380" r="344" stroke-width="1" stroke-dasharray="4 16" stroke-linecap="round"/>
+  </g>
+
+  <!-- 电路走线 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+    <g stroke="#60d8ff" stroke-opacity="0.72">
+      <path d="M452 300H380l-58-58H160"/>
+      <path d="M452 444H370l-70 70H176"/>
+      <path d="M548 236V168l-42-42H380"/>
+      <path d="M452 400H330"/>
+      <circle cx="160" cy="242" r="6" fill="#60d8ff" stroke="none"/>
+      <circle cx="176" cy="514" r="6" fill="#60d8ff" stroke="none"/>
+      <circle cx="380" cy="126" r="6" fill="#60d8ff" stroke="none"/>
+      <circle cx="330" cy="400" r="6" fill="#60d8ff" stroke="none"/>
+    </g>
+    <g stroke="#a78bfa" stroke-opacity="0.7">
+      <path d="M748 300h78l62-62h166"/>
+      <path d="M748 360h126l66 66h130"/>
+      <path d="M652 236v-70l50-50h166"/>
+      <path d="M748 432h74"/>
+      <circle cx="1054" cy="238" r="6" fill="#a78bfa" stroke="none"/>
+      <circle cx="1070" cy="426" r="6" fill="#a78bfa" stroke="none"/>
+      <circle cx="868" cy="116" r="6" fill="#a78bfa" stroke="none"/>
+      <circle cx="822" cy="432" r="6" fill="#a78bfa" stroke="none"/>
+    </g>
+    <g stroke="#ff78c6" stroke-opacity="0.55">
+      <path d="M600 516v74l58 58h168"/>
+      <path d="M556 516l-42 86H356l-52 52H188"/>
+      <circle cx="826" cy="648" r="6" fill="#ff78c6" stroke="none"/>
+      <circle cx="188" cy="654" r="6" fill="#ff78c6" stroke="none"/>
+    </g>
+    <g stroke="#8cf0b7" stroke-opacity="0.45">
+      <path d="M760 276l48-48v-52"/>
+      <path d="M440 276l-48-48v-32"/>
+      <circle cx="808" cy="176" r="5" fill="#8cf0b7" stroke="none"/>
+      <circle cx="392" cy="196" r="5" fill="#8cf0b7" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- 中央芯片 -->
+  <ellipse cx="600" cy="390" rx="170" ry="150" fill="#60d8ff" opacity="0.25" filter="url(#blur)"/>
+  <g stroke="#9ab2e6" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round">
+    <path d="M490 286h-22M490 314h-22M490 342h-22M490 370h-22M490 398h-22M490 426h-22M490 454h-22M490 482h-22"/>
+    <path d="M710 286h22M710 314h22M710 342h22M710 370h22M710 398h22M710 426h22M710 454h22M710 482h22"/>
+    <path d="M506 236v-22M538 236v-22M570 236v-22M602 236v-22M634 236v-22M666 236v-22M694 236v-22"/>
+    <path d="M506 524v22M538 524v22M570 524v22M602 524v22M634 524v22M666 524v22M694 524v22"/>
+  </g>
+  <rect x="460" y="236" width="280" height="288" rx="34" fill="#070d1e" stroke="url(#accent)" stroke-width="2.5"/>
+  <rect x="476" y="252" width="248" height="256" rx="24" fill="#0a1228" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+  <path d="M508 276h-10a12 12 0 0 0-12 12v10M692 276h10a12 12 0 0 1 12 12v10M508 484h-10a12 12 0 0 1-12-12v-10M692 484h10a12 12 0 0 0 12-12v-10" fill="none" stroke="#60d8ff" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <text x="600" y="388" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="92" font-weight="800" letter-spacing="-2" fill="url(#accent)">LXJ</text>
+  <rect x="552" y="410" width="96" height="2" fill="url(#accent)" opacity="0.6"/>
+  <text x="600" y="442" text-anchor="middle" font-family="Consolas, monospace" font-size="14" letter-spacing="3" fill="#aeb9d4">EIE · 262</text>
+  <text x="600" y="468" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#74809c">EST. 2026</text>
+
+  <!-- 右上角信号窗口 -->
+  <g transform="translate(852 86)">
+    <rect width="252" height="134" rx="18" fill="#070d1e" fill-opacity="0.94" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1.5"/>
+    <circle cx="22" cy="22" r="4" fill="#ff78c6" opacity="0.85"/>
+    <circle cx="37" cy="22" r="4" fill="#a78bfa" opacity="0.85"/>
+    <circle cx="52" cy="22" r="4" fill="#60d8ff" opacity="0.85"/>
+    <text x="72" y="26" font-family="Consolas, monospace" font-size="11" letter-spacing="2" fill="#74809c">SIGNAL / 01</text>
+    <path d="M20 88h52l14-32 18 58 16-42 14 20h78" fill="none" stroke="#60d8ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20 108h212" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  </g>
+
+  <!-- 左下角小标签 -->
+  <g transform="translate(70 668)">
+    <rect width="182" height="40" rx="20" fill="#070d1e" fill-opacity="0.8" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="91" y="26" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#aab5cf">LEARN · BUILD · REPEAT</text>
+  </g>
+  <text x="1130" y="724" text-anchor="end" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#53607d">INPUT → LOGIC → OUTPUT</text>
+</svg>
